@@ -1,0 +1,31 @@
+{
+  "name": "e-plant-shopping",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "homepage": "https://anamikchangole.github.io/e-plantShopping/",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "vitest run",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.5.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^7.1.5"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "gh-pages": "^6.3.0",
+    "jsdom": "^29.1.1",
+    "vite": "^6.1.0",
+    "vitest": "^5.1.2"
+  }
+}

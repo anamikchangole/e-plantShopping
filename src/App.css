@@ -1,0 +1,218 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --green-900: #1b4332;
+  --green-700: #2d6a4f;
+  --green-600: #40916c;
+  --green-100: #d8f3dc;
+  --cream-50: #f8faf7;
+  --earth-100: #f1ede4;
+  --text-dark: #1f2933;
+  --text-muted: #52606d;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--cream-50);
+  color: var(--text-dark);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Landing Page Styles */
+.landing-page {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  background-image: url('./assets/nursery-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1.5rem;
+}
+
+.landing-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(15, 41, 28, 0.82) 0%,
+    rgba(21, 52, 36, 0.72) 50%,
+    rgba(12, 32, 22, 0.84) 100%
+  );
+  z-index: 1;
+}
+
+.landing-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1140px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 3rem;
+  align-items: center;
+  color: #ffffff;
+}
+
+.landing-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.15rem;
+}
+
+.landing-badge {
+  display: inline-block;
+  padding: 0.4rem 0.95rem;
+  border-radius: 999px;
+  background-color: rgba(216, 243, 220, 0.16);
+  border: 1px solid rgba(216, 243, 220, 0.45);
+  color: #d8f3dc;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.landing-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.1;
+  color: #ffffff;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.35);
+}
+
+.landing-tagline {
+  font-size: clamp(1.15rem, 2.2vw, 1.5rem);
+  font-weight: 500;
+  color: #b7e4c7;
+  letter-spacing: 0.02em;
+}
+
+.landing-divider {
+  width: 68px;
+  height: 4px;
+  border-radius: 999px;
+  background-color: #74c69d;
+}
+
+.landing-summary {
+  font-size: 1.05rem;
+  color: #edf6f0;
+  max-width: 48ch;
+}
+
+.get-started-btn {
+  margin-top: 0.5rem;
+  padding: 0.95rem 2.2rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #2d6a4f;
+  border: 2px solid #74c69d;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+}
+
+.get-started-btn:hover {
+  background-color: #40916c;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.35);
+}
+
+.get-started-btn:active {
+  transform: translateY(0);
+}
+
+/* AboutUs Component inside Landing Page */
+.about-us-container {
+  background-color: rgba(255, 255, 255, 0.94);
+  color: var(--text-dark);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(8px);
+}
+
+.about-us-heading {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.65rem;
+  color: var(--green-900);
+  margin-bottom: 0.75rem;
+}
+
+.about-us-intro {
+  font-size: 0.97rem;
+  color: var(--text-muted);
+  margin-bottom: 1.35rem;
+}
+
+.about-us-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.about-us-card {
+  background-color: var(--cream-50);
+  border: 1px solid #e2ece5;
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+}
+
+.about-us-card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--green-700);
+  margin-bottom: 0.4rem;
+}
+
+.about-us-card p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 960px) {
+  .landing-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .landing-hero {
+    align-items: center;
+    text-align: center;
+  }
+
+  .landing-summary {
+    max-width: 60ch;
+  }
+}
+
+@media (max-width: 600px) {
+  .landing-page {
+    padding: 2rem 1rem;
+  }
+
+  .about-us-container {
+    padding: 1.35rem;
+  }
+
+  .about-us-grid {
+    grid-template-columns: 1fr;
+  }
+}
